@@ -10,4 +10,9 @@ Need to scrape appropriate archive for historic Australian business news article
 * http://www.dailytelegraph.com.au/news/archives
 * http://australiabusinessnews.com.au/2016/01/ (Can get the current year articles, but there aren't many)
 
+## abc news archive scrape algorithm
+1. Initiate first_date; base_url
+2. For every date from first_date to today
+ 1. While response isn't 404...
+
 
